@@ -24,6 +24,7 @@ Error checklist:
 - Output is lowercase by design; never use where case matters, like passwords or IDs.
 """
 
+assert "=SORT(UNIQUE(" in ENTRY
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(ENTRY)
